@@ -1,0 +1,7 @@
+﻿# PDF Workflow 依赖
+# 安装：pip install -r requirements.txt
+# 国内镜像：pip install -i https://pypi.tuna.tsinghua.edu.cn/simple -r requirements.txt
+
+pypdf>=5.0.0        # PDF 读写、合并、叠加水印
+reportlab>=4.0      # PDF 画布生成
+Pillow>=10.0.0      # PIL 图片水印渲染
